@@ -1,0 +1,6 @@
+{
+  "name": "EDUVERSE: The School Adventure",
+  "description": "Game edukasi multiplayer co-op 2-4 pemain untuk siswa SD, SMP, dan SMA/SMK melintasi Math World, Science Lab, History Land, dan Eco World.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
